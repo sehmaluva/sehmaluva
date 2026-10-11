@@ -103,11 +103,11 @@
     <tr>
       <!-- GitHub Stats -->
       <td>
-        <img src="https://stats.sehmaluva.me/api?username=sehmaluva&show_icons=true&theme=algolia" alt="Sehmaluva's GitHub Stats">
+        <img src="https://stats.sehmaluva.codes/api?username=sehmaluva&show_icons=true&theme=algolia" alt="Sehmaluva's GitHub Stats">
       </td>
       <!-- Top Languages -->
       <td>
-        <img src="https://stats.sehmaluva.me/api/top-langs/?username=sehmaluva&layout=compact&theme=algolia" alt="Top Langs">
+        <img src="https://stats.sehmaluva.codes/api/top-langs/?username=sehmaluva&layout=compact&theme=algolia" alt="Top Langs">
       </td>
     </tr>
   </table>
@@ -117,7 +117,7 @@
 <picture>
   <!-- Fallback -->
   <img
-    src="https://trophies.sehmaluva.me/?username=sehmaluva&theme=dracula&no-frame=false&no-bg=true&margin-w=4&column=5"
+    src="https://trophies.sehmaluva.codes/?username=sehmaluva&theme=dracula&no-frame=false&no-bg=true&margin-w=4&column=5"
     alt="GitHub Trophies"
   />
 </picture>
